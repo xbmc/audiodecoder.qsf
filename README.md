@@ -3,10 +3,10 @@
 This is a [Kodi](https://kodi.tv) audio decoder addon for QSF files.
 
 [![License: GPL-2.0-or-later](https://img.shields.io/badge/License-GPL%20v2+-blue.svg)](LICENSE.md)
-[![Build and run tests](https://github.com/xbmc/audiodecoder.qsf/actions/workflows/build.yml/badge.svg?branch=Nexus)](https://github.com/xbmc/audiodecoder.qsf/actions/workflows/build.yml)
-[![Build Status](https://dev.azure.com/teamkodi/binary-addons/_apis/build/status/xbmc.audiodecoder.qsf?branchName=Nexus)](https://dev.azure.com/teamkodi/binary-addons/_build/latest?definitionId=12&branchName=Nexus)
-[![Build Status](https://jenkins.kodi.tv/view/Addons/job/xbmc/job/audiodecoder.qsf/job/Nexus/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Faudiodecoder.qsf/branches/)
-<!--- [![Build Status](https://ci.appveyor.com/api/projects/status/github/xbmc/audiodecoder.qsf?branch=Nexus&svg=true)](https://ci.appveyor.com/project/xbmc/audiodecoder-qsf?branch=Nexus) -->
+[![Build and run tests](https://github.com/xbmc/audiodecoder.qsf/actions/workflows/build.yml/badge.svg?branch=Q)](https://github.com/xbmc/audiodecoder.qsf/actions/workflows/build.yml)
+[![Build Status](https://dev.azure.com/teamkodi/binary-addons/_apis/build/status/xbmc.audiodecoder.qsf?branchName=Q)](https://dev.azure.com/teamkodi/binary-addons/_build/latest?definitionId=12&branchName=Q)
+[![Build Status](https://jenkins.kodi.tv/view/Addons/job/xbmc/job/audiodecoder.qsf/job/Q/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Faudiodecoder.qsf/branches/)
+<!--- [![Build Status](https://ci.appveyor.com/api/projects/status/github/xbmc/audiodecoder.qsf?branch=Q&svg=true)](https://ci.appveyor.com/project/xbmc/audiodecoder-qsf?branch=Q) -->
 
 ## Build instructions
 
